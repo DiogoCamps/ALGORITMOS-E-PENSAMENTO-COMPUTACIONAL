@@ -1,1 +1,1 @@
-# ALGORITMOS-E-PENSAMENTO-COMPUTACIONAL
+Repositório Faculdade de ADS  
